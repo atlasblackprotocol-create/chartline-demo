@@ -16,7 +16,7 @@ Screenshots are in `shots/`.
 - **Consent:** choose which kinds of data each doctor, pharmacy, group or researcher can see, with a log of every access.
 - **Care:** flags lab values that are trending the wrong way (fit across every reading, not just the latest) and tracks follow-up visits.
 - **Share with a doctor:** builds a health report you preview before sending.
-- **Group view:** a de-identified summary for a sponsoring group, with small groups hidden so no one can be singled out.
+- **Employer view:** a de-identified summary for an employer or other group that sponsors the app, with small groups hidden so no one can be singled out.
 
 ## Demo data is synthetic
 
